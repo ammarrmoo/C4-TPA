@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>From Parking Lot to Living System · C4 Section B e-Portfolio</title>
+    <meta name="description" content="Interactive 3D e-Portfolio for C4 3.0 F26 Section B: Launchpad teams B13 (Electrify Tomorrow) and B14 (Sortify) with the Toronto Parking Authority at the Green P Willard mobility hub." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230b7a3e'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='800' fill='white' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="scene"></div>
+
+    <!-- Landing / title card (rubric 1) -->
+    <section id="landing" class="overlay">
+      <div class="landing-card">
+        <div class="landing-badge">P</div>
+        <p class="eyebrow" id="landing-eyebrow"></p>
+        <h1 id="landing-title"></h1>
+        <p class="lead" id="landing-sub"></p>
+        <div id="landing-team"></div>
+        <div class="landing-actions">
+          <button id="enter-btn" class="btn btn-primary" disabled>Loading the lot…</button>
+          <button id="landing-text" class="btn btn-ghost">Read as a document</button>
+        </div>
+        <p class="hint">Drag to look around · scroll to zoom · click the glowing numbered markers</p>
+      </div>
+    </section>
+
+    <!-- HUD / table of contents -->
+    <header id="hud" hidden>
+      <button id="menu-toggle" class="brand" aria-expanded="true" aria-controls="menu">
+        <span class="brand-p">P</span>
+        <span class="brand-text"><strong>Section B e-Portfolio</strong><small>Willard Mobility Hub</small></span>
+        <span class="chev">▾</span>
+      </button>
+      <nav id="menu" aria-label="Table of contents"></nav>
+      <div class="hud-actions">
+        <button id="tour-btn" class="btn btn-primary btn-sm">▶ Guided tour</button>
+        <button id="overview-btn" class="btn btn-ghost btn-sm">Overview</button>
+        <button id="text-btn" class="btn btn-ghost btn-sm">Text view</button>
+      </div>
+      <div class="progress"><div class="bar"><span id="progress-fill"></span></div><small id="progress-text"></small></div>
+    </header>
+
+    <!-- Info panel -->
+    <aside id="panel" aria-live="polite" hidden>
+      <div class="panel-head">
+        <div class="chips"><span id="p-chip" class="chip"></span><span id="p-where" class="where"></span></div>
+        <button id="p-close" class="icon-btn" aria-label="Close panel">✕</button>
+      </div>
+      <p id="p-kicker" class="eyebrow"></p>
+      <h2 id="p-title"></h2>
+      <p id="p-object" class="object"></p>
+      <div id="p-body" class="panel-body"></div>
+      <div class="panel-foot">
+        <button id="p-prev" class="btn btn-ghost btn-sm">◀ Prev</button>
+        <span id="p-count"></span>
+        <button id="p-next" class="btn btn-primary btn-sm">Next ▶</button>
+      </div>
+    </aside>
+
+    <div id="tooltip" hidden></div>
+    <div id="help">Drag: rotate · Scroll: zoom · Right-drag: pan · Click glowing markers</div>
+
+    <!-- Text / print view -->
+    <section id="textview" class="overlay doc" hidden>
+      <div class="doc-bar">
+        <strong>Section B e-Portfolio: document view</strong>
+        <span><button id="print-btn" class="btn btn-ghost btn-sm">Print / PDF</button><button id="tv-close" class="btn btn-primary btn-sm">Back to the lot</button></span>
+      </div>
+      <article id="tv-body"></article>
+    </section>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
