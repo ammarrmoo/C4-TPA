@@ -9,9 +9,11 @@ import { buildLandmarks } from './scene/landmarks.js';
 import { buildB13 } from './scene/b13Zone.js';
 import { buildB14 } from './scene/b14Zone.js';
 import { buildPlaceholders } from './scene/placeholderZones.js';
+import { buildB10 } from './scene/b10Zone.js';
+import { buildPedestrians } from './scene/pedestrians.js';
 import { createHotspots, colorFor } from './interaction/hotspots.js';
 import { createCameraRig, ZONE_VIEWS } from './interaction/cameraTour.js';
-import { renderPanel, headerFor, teamBlock, tocBlock } from './ui/render.js';
+import { renderPanel, headerFor, tocBlock } from './ui/render.js';
 
 // ───────────────────────── Renderer / scene ─────────────────────────
 const container = document.getElementById('scene');
@@ -61,7 +63,9 @@ buildCars(world);
 buildLandmarks(world);
 buildB13(world);
 buildB14(world);
+buildB10(world);
 buildPlaceholders(world);
+buildPedestrians(world);
 
 // ───────────────────────── UI ─────────────────────────
 const $ = (id) => document.getElementById(id);
@@ -70,10 +74,7 @@ const visited = new Set();
 let current = null;
 
 // Landing (rubric 1)
-$('landing-eyebrow').textContent = `${TEAM.course.split(':')[0]} · ${TEAM.section} · Management e-Portfolio`;
 $('landing-title').textContent = TEAM.portfolioTitle;
-$('landing-sub').textContent = TEAM.portfolioSubtitle;
-$('landing-team').innerHTML = teamBlock();
 
 // Menu (rubric 2 · always-visible TOC): the 4 sections, with the teams under Projects
 const menuRow = (p, label) =>
@@ -282,7 +283,8 @@ function frame() {
 }
 frame();
 $('enter-btn').disabled = false;
-$('enter-btn').textContent = 'Enter the lot →';
+$('enter-btn').innerHTML = '<span class="enter-label">Enter the lot</span><span class="enter-arrow">→</span>';
+$('enter-btn').classList.add('ready');
 
 window.addEventListener('resize', () => {
   camera.aspect = window.innerWidth / window.innerHeight;

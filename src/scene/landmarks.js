@@ -108,10 +108,10 @@ export function buildLandmarks(world) {
   bb.add(cyl(0.22, 0.22, 5, P, { x: -4, y: 2.5 }), cyl(0.22, 0.22, 5, P, { x: 4, y: 2.5 }));
   const bs = signBoard(13, 5, [
     ['THE CHALLENGE', 24, '#ffe066'],
-    ['How might a parking lot', 38],
-    ['become a living system?', 38],
+    ['Re-imagining how', 38],
+    ['Toronto moves', 38],
     [' ', 10],
-    ['Energy · Materials · People · Partner fit', 22, '#cdeedb', '500'],
+    ['Choice · Ease · Speed at the mobility hub', 22, '#cdeedb', '500'],
   ], { bg: '#0d3b24', border: '#ffe066' }, 0.3);
   bs.position.y = 7.4;
   bb.add(bs);

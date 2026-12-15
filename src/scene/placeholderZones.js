@@ -52,5 +52,4 @@ function placeholderPad(world, code, x, z) {
 
 export function buildPlaceholders(world) {
   placeholderPad(world, 'B8', -40, 30);
-  placeholderPad(world, 'B10', -16, 30);
 }

@@ -4,29 +4,25 @@ import { colorFor, ZONE_COLORS } from '../interaction/hotspots.js';
 const esc = (s) => s; // content is authored HTML; keep as-is
 
 export function teamBlock() {
-  const mgmt = TEAM.management.map((n) => `<li>${n}</li>`).join('');
   const teams = TEAM.teams
-    .map(
-      (t) => `<div class="team-card" style="--c:${ZONE_COLORS[t.code] || '#888'}">
+    .map((t) => {
+      const members = t.members.length
+        ? `<ul class="members">${t.members.map((m) => `<li><b>${m.name}</b><small>${m.faculty}</small></li>`).join('')}</ul>`
+        : '<p class="soon">Team details coming soon</p>';
+      return `<div class="team-card" style="--c:${ZONE_COLORS[t.code] || '#888'}">
         <div class="team-code">${t.code}</div>
-        <div class="team-name">${t.name}</div>
-        <ul>${t.members.map((m) => `<li>${m}</li>`).join('')}</ul>
-      </div>`
-    )
+        <div class="team-name">${t.name.startsWith('TODO') ? 'Project title coming soon' : t.name}</div>
+        <div class="manager"><span>Manager</span>${t.manager || 'To be added'}</div>
+        ${members}
+      </div>`;
+    })
     .join('');
   return `
-    <div class="team-grid">
-      <div class="team-card" style="--c:#ffd23f">
-        <div class="team-code">MGMT</div>
-        <div class="team-name">${TEAM.managementTeamName}</div>
-        <ul>${mgmt}</ul>
-      </div>
-      ${teams}
-    </div>
+    <div class="team-grid">${teams}</div>
     <div class="partner-row">
-      <div><span class="lbl">Project partner</span><strong>${TEAM.partner.organization}</strong><br/>${TEAM.partner.contacts.join('<br/>')}</div>
+      <div><span class="lbl">Project partner</span><strong>${TEAM.partner.organization}</strong></div>
       <div><span class="lbl">Site</span>${TEAM.partner.site}</div>
-      <div><span class="lbl">Program</span>${TEAM.course}<br/>${TEAM.teachingTeam.join('<br/>')}</div>
+      <div><span class="lbl">Program</span>${TEAM.course}</div>
       <div><span class="lbl">Advisors</span>${TEAM.advisors.join('<br/>')}</div>
     </div>`;
 }
@@ -70,6 +66,12 @@ function cssBlock(css) {
   return `<div class="css-grid">${col('continue', 'Continue', '#2fe07a', '')}${col('start', 'Start', '#ffb020', '')}${col('stop', 'Stop', '#ff3b30', '')}</div>`;
 }
 
+function statsBlock(stats, note) {
+  return `<div class="stats-grid">${stats.map((x) => `<div class="stat"><b>${x.value}</b><span>${x.label}</span></div>`).join('')}</div>${
+    note ? `<p class="stats-note">${note}</p>` : ''
+  }`;
+}
+
 function timelineBlock(items) {
   return `<ol class="timeline">${items.map((t) => `<li><b>${t.when}</b><span>${t.what}</span></li>`).join('')}</ol>`;
 }
@@ -101,6 +103,7 @@ export function renderEntry(h, interactive = true) {
   }
   if (h.special === 'toc') html += tocBlock(interactive);
   if (h.special === 'timeline') html += timelineBlock(h.timeline);
+  if (h.special === 'stats') html += statsBlock(h.stats, h.statsNote);
   if (h.media) {
     html += h.media
       .map((m) => `<figure><img src="${m.src}" alt="${m.caption}" loading="lazy"/><figcaption>${m.caption}</figcaption></figure>`)

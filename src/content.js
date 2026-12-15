@@ -5,46 +5,73 @@
 // ─────────────────────────────────────────────────────────────
 
 export const TEAM = {
-  portfolioTitle: 'From Parking Lot to Living System',
+  portfolioTitle: 'Re-imagining Parking',
   portfolioSubtitle:
     'Section B Management e-Portfolio · C4 3.0 F26 · TPA Green P Mobility Hub, 265 Willard Ave',
   section: 'Section B',
   course: 'C4 3.0 F26: Cross-Campus Capstone Classroom (C4), York University',
-  managementTeamName: 'TODO: Management team name',
-  management: [
-    'TODO: Manager name 1',
-    'TODO: Manager name 2',
-    'TODO: Manager name 3',
-  ],
+  // Each Launchpad team with its Management-team manager.
+  // members: { name, faculty }. An empty list shows "Team details coming soon".
   teams: [
     {
       code: 'B8',
       name: 'TODO: B8 project title',
-      members: ['TODO: Member 1', 'TODO: Member 2', 'TODO: Member 3', 'TODO: Member 4', 'TODO: Member 5'],
+      manager: 'Mehrsa Shams',
+      members: [], // TODO: B8 members
     },
     {
       code: 'B10',
-      name: 'TODO: B10 project title',
-      members: ['TODO: Member 1', 'TODO: Member 2', 'TODO: Member 3', 'TODO: Member 4', 'TODO: Member 5'],
+      name: 'Beyond Parking: From Liminal Space to Third Place',
+      manager: 'Ammar Mohamed',
+      members: [
+        { name: 'Nina Dang', faculty: 'Lassonde School of Engineering' },
+        { name: 'Leighann Catipon', faculty: 'Faculty of Liberal Arts & Professional Studies' },
+        { name: 'Jasmeet Gill', faculty: 'Faculty of Liberal Arts & Professional Studies' },
+        { name: 'Mahtab Rezaee', faculty: 'Faculty of Science' },
+        { name: 'Ryan Vurinaris', faculty: 'Faculty of Environmental & Urban Change' },
+        { name: 'Parastou Ghasemifard', faculty: 'Faculty of Science' },
+        { name: 'Louis Wai Hei Leung', faculty: 'Lassonde School of Engineering' },
+        { name: 'Giovanni Smith-Alvarez', faculty: 'Lassonde School of Engineering' },
+      ],
     },
     {
       code: 'B13',
       name: 'Electrify Tomorrow',
-      members: ['TODO: Member 1', 'TODO: Member 2', 'TODO: Member 3', 'TODO: Member 4', 'TODO: Member 5'],
+      manager: 'May Sharifi',
+      members: [
+        { name: 'Ephratah', faculty: 'Lassonde School of Engineering' },
+        { name: 'Jessica', faculty: 'Faculty of Liberal Arts & Professional Studies' },
+        { name: 'Fabian', faculty: 'Faculty of Environmental & Urban Change' },
+        { name: 'Craig', faculty: 'Faculty of Environmental & Urban Change' },
+        { name: 'Mohammed', faculty: 'Lassonde School of Engineering' },
+        { name: 'Amir', faculty: 'School of the Arts, Media, Performance & Design' },
+        { name: 'Varvara', faculty: 'Faculty of Science' },
+        { name: 'Khoi', faculty: 'Lassonde School of Engineering' },
+        { name: 'Catalin', faculty: 'Schulich School of Business' },
+      ],
     },
     {
       code: 'B14',
       name: 'Sortify: Making Waste Sorting More Engaging',
-      members: ['TODO: Member 1', 'TODO: Member 2', 'TODO: Member 3', 'TODO: Member 4', 'TODO: Member 5'],
+      manager: 'May Sharifi',
+      members: [
+        { name: 'Muhammad Afaq', faculty: 'Faculty of Liberal Arts & Professional Studies · Economics' },
+        { name: 'Kamyar Ahmadi', faculty: 'Faculty of Health · Biology' },
+        { name: 'Mariam Ahmed', faculty: 'Faculty of Health · Psychology' },
+        { name: 'Giuseppe Azzarito', faculty: 'Lassonde School of Engineering · Mechanical Engineering' },
+        { name: 'Adam Cherti', faculty: 'Faculty of Science · Physics' },
+        { name: 'Danielle Glover', faculty: 'Faculty of Liberal Arts & Professional Studies · Children, Childhood & Youth' },
+        { name: 'Masarrat Khan', faculty: 'Faculty of Environmental & Urban Change · Cities, Regions, Planning' },
+        { name: 'Luke Memmo', faculty: 'Lassonde School of Engineering · Civil Engineering' },
+        { name: 'Hyeonbeen Yoon (Ida)', faculty: 'Lassonde School of Engineering · Computer Science' },
+      ],
     },
   ],
   partner: {
     organization: 'Toronto Parking Authority (TPA), Green P',
     site: 'Green P Mobility Hub, 265 Willard Ave, Toronto',
-    contacts: ['TODO: Partner contact name, title', 'TODO: Partner contact name, title'],
   },
   advisors: ['GHD (engineering consultancy): feasibility input to B13'],
-  teachingTeam: ['TODO: Course director', 'TODO: TA / facilitator'],
 };
 
 export const LINKS = {
@@ -53,6 +80,7 @@ export const LINKS = {
   yorkU: 'https://www.yorku.ca',
   ghd: 'https://www.ghd.com',
   sdg7: 'https://sdgs.un.org/goals/goal7',
+  sdg8: 'https://sdgs.un.org/goals/goal8',
   sdg9: 'https://sdgs.un.org/goals/goal9',
   sdg11: 'https://sdgs.un.org/goals/goal11',
   sdg12: 'https://sdgs.un.org/goals/goal12',
@@ -64,8 +92,9 @@ export const LINKS = {
 
 export const SDGS = [
   { n: 7, name: 'Affordable & Clean Energy', color: '#FCC30B', url: LINKS.sdg7, teams: 'B13' },
+  { n: 8, name: 'Decent Work & Economic Growth', color: '#A21942', url: LINKS.sdg8, teams: 'B10' },
   { n: 9, name: 'Industry, Innovation & Infrastructure', color: '#FD6925', url: LINKS.sdg9, teams: 'B13' },
-  { n: 11, name: 'Sustainable Cities & Communities', color: '#FD9D24', url: LINKS.sdg11, teams: 'B13 · B14' },
+  { n: 11, name: 'Sustainable Cities & Communities', color: '#FD9D24', url: LINKS.sdg11, teams: 'B10 · B13 · B14' },
   { n: 12, name: 'Responsible Consumption & Production', color: '#BF8B2E', url: LINKS.sdg12, teams: 'B14' },
   { n: 13, name: 'Climate Action', color: '#3F7E44', url: LINKS.sdg13, teams: 'B13 · B14 (indirect)' },
 ];
@@ -119,8 +148,8 @@ export const ITEMS = [
       {
         h: 'Collaborators',
         body: [
-          'This e-Portfolio is the legacy piece for <strong>Section B</strong> of the C4 Cross-Campus Capstone Classroom. It brings together the work of four Launchpad teams (<strong>B8, B10, B13 and B14</strong>) and the Management team that supported them. The teams worked with the <strong>Toronto Parking Authority (TPA / Green P)</strong> on the Green P mobility hub at <strong>265 Willard Ave</strong>. TODO: confirm the partner and site for B8 and B10.',
-          'TODO: one sentence each on <strong>B8</strong> and <strong>B10</strong>. Team <strong>B13, Electrify Tomorrow</strong>, looked at EV charging: how a lot built for parked cars can become a hub for charging them. Team <strong>B14, Sortify</strong>, looked at waste: how to get the people passing through the hub to put the right item in the right bin.',
+          'This e-Portfolio is the legacy piece for <strong>Section B</strong> of the C4 Cross-Campus Capstone Classroom. It brings together the work of four Launchpad teams (<strong>B8, B10, B13 and B14</strong>) and the Management team that supported them. The teams worked with the <strong>Toronto Parking Authority (TPA / Green P)</strong> on the Green P mobility hub at <strong>265 Willard Ave</strong>. TODO: confirm the partner and site for B8.',
+          'TODO: one sentence on <strong>B8</strong>. Team <strong>B10, Beyond Parking</strong>, looked at people: how a lot where drivers park and leave could become a "third place" where they stay, using rotating pop-ups paid for by partners. Team <strong>B13, Electrify Tomorrow</strong>, looked at EV charging: how a lot built for parked cars can become a hub for charging them. Team <strong>B14, Sortify</strong>, looked at waste: how to get the people passing through the hub to put the right item in the right bin.',
           'The Management team acted as a link between the two teams and the partner. We tracked progress, set up check-ins, connected the teams to partner feedback, and now synthesize the four projects into this portfolio. We are not the authors of the projects. Our job here is to show how they fit together.',
         ],
       },
@@ -149,8 +178,23 @@ export const ITEMS = [
       {
         h: 'The central challenge',
         body: [
-          '<em>How might the Green P mobility hub at 265 Willard Ave become a more sustainable, more usable place for the people who pass through it, and not just a place to store cars?</em>',
-          'TODO: Replace with the exact challenge question from the TPA brief if it is worded differently.',
+          '<em>How might TPA re-imagine the Green P mobility hub at 265 Willard Ave so it delivers a seamless mobility experience, with choice, ease and speed, for everyone who moves through it?</em>',
+          'Each Launchpad team answered a part of this question: B10 through what people do at the hub, B13 through energy, and B14 through waste (TODO: add B8).',
+        ],
+      },
+      {
+        h: 'Our partner: mission, vision & priorities',
+        body: [
+          '<strong>Mission:</strong> "To re-imagine how Toronto moves by creating a seamless mobility experience that delivers on choice, ease, and speed through Toronto."',
+          '<strong>Vision:</strong> "To be recognized as one of the world\'s best providers of sustainable parking, bike share and last mile mobility experiences."',
+          'TPA\'s five <strong>operational imperatives</strong>, and how the section\'s projects connect to them:',
+        ],
+        bullets: [
+          '<strong>Build a Great Place to Work:</strong> B14 tackles litter that creates extra work for site staff.',
+          '<strong>Drive Sustainable Growth:</strong> B10 looks for revenue beyond parking fees; B13 prepares lots for EV growth without overloading the grid.',
+          '<strong>Strengthen the Core, Execute with Excellence:</strong> B13\'s load management gets more out of fewer chargers; B14 gets the basics of correct disposal right first.',
+          '<strong>Connect with our Customers:</strong> B10 gives drivers somewhere to be while they wait; B13 extends the Green P app; B14 teaches sorting through a game.',
+          '<strong>Innovate with our City Stakeholders/Partners:</strong> B10\'s partner tiers, B13\'s work with utilities and engineers, and B14\'s alignment with City waste rules.',
         ],
       },
       {
@@ -172,7 +216,7 @@ export const ITEMS = [
       {
         h: 'Impact on the UN SDGs',
         body: [
-          'B13 and B14 together touch five Sustainable Development Goals (TODO: add the SDGs for B8 and B10). Following B14\'s own approach, we separate direct effects from indirect ones. B14 called its link to SDG 13 indirect, and we agree.',
+          'B10, B13 and B14 together touch six Sustainable Development Goals (TODO: add the SDGs for B8). Following B14\'s own approach, we separate direct effects from indirect ones. B14 called its link to SDG 13 indirect, and we agree.',
         ],
       },
     ],
@@ -189,17 +233,17 @@ export const ITEMS = [
     rubric: '5',
     object: 'Info kiosk',
     title: 'Cross-Project Synthesis',
-    kicker: 'Reading the two projects together',
+    kicker: 'Reading the projects together',
     special: 'compare',
     sections: [
       {
         h: 'Common threads',
         bullets: [
-          'TODO: add threads that include B8 and B10 once their final reports are in. The points below are drawn from B13 and B14.',
-          '<strong>Both teams changed direction after TPA feedback.</strong> B13 dropped curbside and residential charging and moved the accessibility goal into the hub. B14 narrowed three directions down to "correct disposal first".',
-          '<strong>Both treat the lot as a system.</strong> B13 treats it as an energy system (solar → storage → load management → app). B14 treats it as a system of behaviour and materials (game → bin design → station placement → measurement).',
-          '<strong>Both design for the moment of use</strong>: the 20-minute charger reservation and QR check-in, and the moment someone stands at a bin holding a coffee cup.',
-          '<strong>Both use the Green P ecosystem as the delivery channel.</strong> B13 extends the Green P app, and B14 places stations around existing hub features.',
+          'TODO: add threads that include B8 once its final report is in. The points below are drawn from B10, B13 and B14.',
+          '<strong>Every team changed direction after TPA feedback.</strong> B10 dropped its all-in-one Green P Connect app because TPA said the idea was too broad and its own digital work was already under way. B13 dropped curbside and residential charging and moved the accessibility goal into the hub. B14 narrowed three directions down to "correct disposal first".',
+          '<strong>Each team treats the lot as a system.</strong> B10 treats it as a social and economic system (partners → pop-ups → time spent on site → revenue). B13 treats it as an energy system (solar → storage → load management → app). B14 treats it as a system of behaviour and materials (game → bin design → station placement → measurement).',
+          '<strong>Each designs for the moment of use</strong>: the hour or more an EV driver waits at a charger (B10), the 20-minute charger reservation and QR check-in (B13), and the moment someone stands at a bin holding a coffee cup (B14).',
+          '<strong>Each works through the Green P ecosystem, with one tension to flag.</strong> B13 extends the Green P app and B14 places stations around existing hub features. B10 was told TPA\'s digital work is already under way, which TPA should weigh against B13\'s proposed app extension.',
         ],
       },
       {
@@ -217,7 +261,7 @@ export const ITEMS = [
         bullets: [
           '<strong>No baseline data.</strong> Nobody measures contamination at the site (B14), and grid capacity sets hard limits that are hard to model from outside (B13).',
           '<strong>Partner constraints.</strong> Good ideas outside TPA\'s mandate had to be dropped or reshaped.',
-          '<strong>Proving impact in one term.</strong> Neither team could run a real field trial, so both rely on proposed pilots.',
+          '<strong>Proving impact in one term.</strong> B13 and B14 rely on proposed pilots. B10 ran a real pilot, but on campus with students rather than at Willard with EV drivers, and no money changed hands.',
           '<strong>Converting a concept into operations.</strong> Staff workload, maintenance and capital budgets decide what actually gets built.',
         ],
       },
@@ -226,6 +270,7 @@ export const ITEMS = [
         body: [
           '<strong>The charging session is a captive moment.</strong> B13\'s app has drivers reserve a charger for about 20 minutes. B14 needs a few minutes of attention to teach sorting rules. A three-bin station at the chargers (already in B14\'s site plan), with a QR code linking to Sortify shown in the Green P app during charging, joins the two projects for almost no extra cost.',
           '<strong>One app, two behaviours.</strong> If the Green P app already handles reservations and QR check-in, it can also host the Sortify module and the QR contamination pilot. That gives TPA one channel to maintain and one data dashboard.',
+          '<strong>The EV charging wait links three teams.</strong> B10 found drivers wait up to an hour on fast chargers and several hours on Level 2, with nowhere to go. A B10 pop-up on 2–4 spots next to B13\'s chargers, with one of B14\'s sorting stations beside it, turns that wait into a single "charging plaza" pilot. Drivers get somewhere to be, vendors get customers, and the bins catch the cups the pop-up creates.',
           '<strong>Measure before you scale.</strong> B14 proposed before-and-after measurement and B13 accepted a long payback. Together they point to a single pilot framework: one pilot zone at Willard, with baseline data on energy draw and contamination, reviewed together.',
         ],
       },
@@ -233,14 +278,14 @@ export const ITEMS = [
     compare: {
       cols: ['', 'B8', 'B10', 'B13 · Electrify Tomorrow', 'B14 · Sortify'],
       rows: [
-        ['Flow being managed', 'TODO', 'TODO', 'Energy (electrons)', 'Materials (waste)'],
-        ['Core problem', 'TODO', 'TODO', 'Grid limits vs. rising EV demand', 'Bin confusion, unmeasured contamination, staff burden'],
-        ['Pivot', 'TODO', 'TODO', 'Curbside/residential → inside the hub', 'Three directions → correct disposal first'],
-        ['Main lever', 'TODO', 'TODO', 'Infrastructure + software', 'Education + physical design'],
-        ['Cost profile', 'TODO', 'TODO', 'High capital, multi-year payback', 'Low cost, quick to pilot'],
-        ['Evidence stance', 'TODO', 'TODO', 'Feasibility via GHD/industry input', 'Explicit about not overclaiming; QR pilot proposed'],
-        ['Delivery channel', 'TODO', 'TODO', 'Green P app extension', 'Web game + on-site stations'],
-        ['Standout strength', 'TODO', 'TODO', 'Interdisciplinary reflection', 'Honesty about evidence'],
+        ['Flow being managed', 'TODO', 'People & time on site', 'Energy (electrons)', 'Materials (waste)'],
+        ['Core problem', 'TODO', 'Lot is car storage only; reliance on parking fees; idle EV wait time', 'Grid limits vs. rising EV demand', 'Bin confusion, unmeasured contamination, staff burden'],
+        ['Pivot', 'TODO', 'App + amenities → partner-funded pop-ups', 'Curbside/residential → inside the hub', 'Three directions → correct disposal first'],
+        ['Main lever', 'TODO', 'Partnerships + programming', 'Infrastructure + software', 'Education + physical design'],
+        ['Cost profile', 'TODO', 'Very low, partner-funded (~$243 pilot)', 'High capital, multi-year payback', 'Low cost, quick to pilot'],
+        ['Evidence stance', 'TODO', 'Real pilot with survey data; says plainly revenue is unproven', 'Feasibility via GHD/industry input', 'Explicit about not overclaiming; QR pilot proposed'],
+        ['Delivery channel', 'TODO', 'Physical pop-ups on site', 'Green P app extension', 'Web game + on-site stations'],
+        ['Standout strength', 'TODO', 'Tested within the term with real users', 'Interdisciplinary reflection', 'Honesty about evidence'],
       ],
     },
   },
@@ -256,7 +301,8 @@ export const ITEMS = [
       {
         h: 'Overall achievements',
         bullets: [
-          'Two complete, partner-tested concepts for the <strong>same site</strong>, which fit together rather than compete.',
+          'Three complete, partner-tested concepts for the <strong>same site</strong>, which fit together rather than compete (TODO: add B8).',
+          '<strong>B10:</strong> a real pop-up pilot (Dec 2, about $243, sponsored by Celsius) with 92.7% of attendees satisfied, 9 of 16 businesses ready to join a program, and a full partner and fee model for TPA.',
           '<strong>B13:</strong> a four-part energy system (solar canopies, BESS, dynamic load management, app extension), shown in a poster, a trifold, a 3D rendering, a physical model and app mockups.',
           '<strong>B14:</strong> a working, public learning game (Sortify), three original bin designs, and a site plan with four stations across P1 and P2.',
           'Both teams turned partner feedback into a clear pivot instead of defending their first idea.',
@@ -307,6 +353,7 @@ export const ITEMS = [
       { when: 'Oct 26', what: 'TPA meeting: bin confusion (cups, lids, mixed packaging) and litter workload surface for B14.' },
       { when: 'Pivot', what: 'B13 moves accessibility into the hub; B14 commits to "correct disposal first".' },
       { when: 'Build', what: 'Sortify game, bin concepts, solar/BESS system design, app mockups, physical model.' },
+      { when: 'Dec 2', what: 'B10 runs its pop-up pilot at York\'s Atkinson lot, the only live field test in the section.' },
       { when: 'Dec 11', what: 'Final reports submitted; showcase to partner.' },
     ],
     sections: [
@@ -358,7 +405,7 @@ export const ITEMS = [
       {
         h: 'Next steps',
         bullets: [
-          '<strong>Run a joint pilot at Willard:</strong> one three-bin station beside the EV chargers, a QR code linking to Sortify, and a before-and-after contamination audit.',
+          '<strong>Run a joint "charging plaza" pilot at Willard:</strong> B10\'s 4-week pop-up trial on 2–4 spots beside the EV chargers, one of B14\'s three-bin stations with a QR code linking to Sortify, and before-and-after measures of dwell time, vendor sales and contamination.',
           '<strong>Do a grid and load study</strong> with the local utility and an engineering firm (e.g., GHD) before buying canopy or BESS equipment.',
           '<strong>Build the app features in stages:</strong> charger reservation and QR check-in first, then a Sortify module during charging sessions.',
         ],
@@ -439,19 +486,67 @@ export const ITEMS = [
     ],
   },
 
-  // ─────────────────────── B10 (placeholder) ───────────────────────
+  // ─────────────────────── B10 · Beyond Parking ───────────────────────
   {
     id: 'b10-rep',
     zone: 'projects',
     team: 'B10',
     rubric: '9',
     title: 'Representation of the Project',
+    special: 'stats',
+    stats: [
+      { value: '92.7%', label: 'of attendees satisfied' },
+      { value: '94.5%', label: 'felt safe' },
+      { value: '87.3%', label: 'said the lot felt more welcoming than usual' },
+      { value: '69.1%', label: 'found the pop-up by walking past' },
+      { value: '9 / 16', label: 'businesses would join a permanent program' },
+      { value: '~$243', label: 'pilot cost, sponsored by Celsius' },
+    ],
+    statsNote: 'Dec 2 pilot at York\'s Atkinson parking lot. Survey: 65 responses before the event, 55 after.',
     sections: [
-      { h: 'Goals & intended outcomes', body: ['TODO: B10 goals and intended outcomes.'] },
-      { h: 'Key achievements', body: ['TODO: B10 key achievements and deliverables.'] },
-      { h: 'Strategies & processes', body: ['TODO: B10 strategies and processes.'] },
-      { h: 'Critical evaluation', body: ['TODO: B10 strengths and limitations.'] },
-      { h: 'Recommendations', body: ['TODO: B10 recommendations.'] },
+      {
+        h: 'Goals & intended outcomes',
+        body: [
+          'Turn 265 Willard from car storage into a <strong>"third place"</strong>: sociologist Ray Oldenburg\'s term for an informal gathering space outside home and work. Today people park, charge or grab a Bike Share and leave.',
+        ],
+        bullets: [
+          '<strong>New revenue:</strong> parking fees bring in about 89% of TPA\'s budgeted revenue for 2026, so other income would reduce that dependence.',
+          '<strong>Time spent on site:</strong> EV drivers wait under an hour on the fast charger and several hours on Level 2, with nowhere to sit or buy a drink.',
+          '<strong>The plan:</strong> rotating pop-ups paid for by partners, set up on a few underused parking spots, with no construction needed.',
+        ],
+      },
+      {
+        h: 'Key achievements',
+        bullets: [
+          'Ran a <strong>live pop-up pilot</strong> on December 2 at York\'s Atkinson parking lot, sponsored by Celsius energy drinks, for about $243. The results are in the tiles above.',
+          'Contacted <strong>16 businesses</strong>; <strong>9</strong> said they would join a permanent program.',
+          'Built a complete handover for TPA: partner tiers, a proposed fee model, a Willard plan, a 12-month roadmap, an 8-step pop-up guide, and reusable tools.',
+        ],
+      },
+      {
+        h: 'Strategies & processes',
+        bullets: [
+          '<strong>Test a real version within the term</strong> instead of only proposing one.',
+          '<strong>Let partners pay:</strong> sponsors and vendors cover the cost, so TPA needs no capital spending.',
+          '<strong>Be seen on site:</strong> 69.1% of attendees found the pop-up just by walking past, far more than through Instagram.',
+          '<strong>Learn from partner outreach:</strong> brands with campus ambassador programs moved fastest.',
+        ],
+      },
+      {
+        h: 'Critical evaluation',
+        body: [
+          '<strong>Strengths:</strong> the only team in the section with live field data, a low-cost model TPA could start quickly, and honesty about its limits. <strong>Limitations</strong> (which the report states plainly several times): no money changed hands, nothing was sold and no partner paid a fee, so the revenue model is untested. The pilot was on campus with students, not at Willard with EV drivers, and the survey results are self-reported.',
+        ],
+      },
+      {
+        h: 'Recommendations',
+        bullets: [
+          'Run the proposed 4-week trial at Willard on 2–4 spots near the EV chargers.',
+          'Charge a real fee during the trial, so the revenue model is actually tested.',
+          'Measure what TPA cares about: time EV drivers spend on site, vendor sales and fees collected.',
+          'Start with brands that have ambassador programs, and line up local cafés well in advance.',
+        ],
+      },
     ],
   },
   {
@@ -461,10 +556,39 @@ export const ITEMS = [
     rubric: '10',
     title: 'Project Development Journey',
     sections: [
-      { h: 'Starting point', body: ['TODO: where B10 started.'] },
-      { h: 'Major developments', body: ['TODO: B10 pivots and milestones.'] },
-      { h: 'Challenges', body: ['TODO: B10 challenges.'] },
-      { h: 'Lessons learned', body: ['TODO: B10 lessons learned.'] },
+      {
+        h: 'Starting point',
+        body: [
+          'Two broad ideas: <strong>Green P Connect</strong>, an app combining all of TPA\'s mobility services, and <strong>Green P+</strong>, which added amenities and business partners to the lots.',
+        ],
+      },
+      {
+        h: 'Major developments',
+        bullets: [
+          'TPA said both ideas were too broad, and that its own digital work was already under way, so the team <strong>dropped the app</strong>.',
+          'The team compared <strong>community art and lighting</strong> with <strong>pop-ups</strong>, and chose pop-ups because they could earn revenue and could be tested within the term.',
+          'Reached out to 16 businesses and secured Celsius as the pilot sponsor.',
+          'Ran the <strong>December 2 pilot</strong>, with surveys before and after.',
+          'Turned the results into partner tiers, a fee model and a plan for Willard.',
+        ],
+      },
+      {
+        h: 'Challenges',
+        bullets: [
+          'Small cafés can\'t commit on short notice.',
+          'Chains need head-office approval.',
+          'The only site available to test on was on campus, not Willard.',
+          'No transactions took place, so revenue could not be shown.',
+        ],
+      },
+      {
+        h: 'Lessons learned',
+        bullets: [
+          'Being visible on site matters more than social media.',
+          'Partners with ambassador programs can say yes quickly; local businesses need more time.',
+          'A small real test teaches more than a big plan, but only if you are clear about what it did not prove.',
+        ],
+      },
     ],
   },
   {
@@ -474,10 +598,46 @@ export const ITEMS = [
     rubric: '11',
     title: 'Project Legacy Plans',
     sections: [
-      { h: 'Future direction', body: ['TODO: B10 future direction.'] },
-      { h: 'Continuation feasibility', body: ['TODO: how feasible it is to continue B10.'] },
-      { h: 'Responsible interest holders', body: ['TODO: who owns B10 next.'] },
-      { h: 'Barriers', body: ['TODO: B10 barriers.'] },
+      {
+        h: 'Future direction',
+        body: [
+          'A <strong>12-month roadmap in three phases</strong>, starting with a 4-week trial at Willard on 2–4 spots near the EV chargers with nearby cafés such as Zaza and Coffee Tree. An <strong>8-step guide</strong> shows how to run each pop-up.',
+        ],
+      },
+      {
+        h: 'What TPA receives',
+        bullets: [
+          '<strong>Three partner tiers:</strong> sampling sponsors, local vendor stalls, and nearby businesses offering discounts to Green P customers.',
+          '<strong>Proposed fees:</strong> a $100/day stall fee, 10% of vendor sales, or $250 per sponsored event.',
+          '<strong>Reusable tools:</strong> survey templates, an outreach tracker and a food safety guide.',
+        ],
+      },
+      {
+        h: 'Continuation feasibility',
+        body: [
+          '<strong>High for the trial:</strong> it needs no construction, costs little, and 9 businesses have already said they are interested. <strong>Still unproven:</strong> whether partners will actually pay the proposed fees, and whether EV drivers at Willard behave like students on campus.',
+        ],
+      },
+      {
+        h: 'Responsible interest holders',
+        bullets: [
+          'TPA / Green P: site, permissions, fee collection',
+          'Sponsors and vendors (e.g., Zaza, Coffee Tree, brands with ambassador programs)',
+          'EV drivers, transit riders and Bike Share users at Willard',
+          'City of Toronto: food safety and permit rules',
+          'Future C4 cohorts: running and measuring trials',
+        ],
+      },
+      {
+        h: 'Barriers',
+        bullets: [
+          'The revenue model has not been tested',
+          'Partner lead times and head-office approval',
+          'Permits and food safety requirements',
+          'Giving up paid parking spots for pop-ups',
+          'Weather and seasons, since outdoor pop-ups in Toronto are harder in winter (our analysis)',
+        ],
+      },
     ],
   },
 
@@ -668,7 +828,7 @@ export const ITEMS = [
       {
         h: 'Major takeaways',
         body: [
-          'Seen together, B13 and B14 make the same argument from two directions. <strong>A parking lot is a living system</strong>, with energy coming in, materials going out, and people in between making small decisions at chargers and bins. The best designs in this section act at those moments, and they started to work once the teams fitted them to what the partner can own.',
+          'Seen together, B10, B13 and B14 make the same argument from three directions (TODO: add B8). <strong>A mobility hub is much more than a parking lot</strong>. It has energy coming in, materials going out, and people who could stay instead of leaving, making small decisions at chargers, bins and pop-ups. The best designs in this section act at those moments, and they started to work once the teams fitted them to what the partner can own.',
         ],
       },
       {
@@ -731,9 +891,9 @@ export const PANELS = [
     id: 'b10',
     zone: 'projects',
     team: 'B10',
-    title: 'B10 · TODO: Project title',
+    title: 'B10 · Beyond Parking',
     kicker: 'Section 3 · Individual Project Analysis',
-    object: 'B10 project pad (placeholder)',
+    object: 'Pop-up market: tents, vendor stall, seating',
     items: ['b10-rep', 'b10-journey', 'b10-legacy'],
   },
   {
