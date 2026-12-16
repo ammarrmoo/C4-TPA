@@ -15,7 +15,7 @@ export const TEAM = {
   teams: [
     {
       code: 'B8',
-      name: 'TODO: B8 project title',
+      name: 'Redesigning the Lot: Safe, Secure, Accessible',
       manager: 'Mehrsa Shams',
       members: [], // TODO: B8 members
     },
@@ -68,10 +68,10 @@ export const TEAM = {
     },
   ],
   partner: {
-    organization: 'Toronto Parking Authority (TPA), Green P',
+    organization: 'Toronto Parking Authority (TPA), Green P · GHD',
     site: 'Green P Mobility Hub, 265 Willard Ave, Toronto',
   },
-  advisors: ['GHD (engineering consultancy): feasibility input to B13'],
+  advisors: ['GHD (engineering consultancy): partner to B8, B10 and B13, including feasibility input'],
 };
 
 export const LINKS = {
@@ -79,6 +79,7 @@ export const LINKS = {
   greenP: 'https://parking.greenp.com',
   yorkU: 'https://www.yorku.ca',
   ghd: 'https://www.ghd.com',
+  sdg3: 'https://sdgs.un.org/goals/goal3',
   sdg7: 'https://sdgs.un.org/goals/goal7',
   sdg8: 'https://sdgs.un.org/goals/goal8',
   sdg9: 'https://sdgs.un.org/goals/goal9',
@@ -91,10 +92,11 @@ export const LINKS = {
 };
 
 export const SDGS = [
-  { n: 7, name: 'Affordable & Clean Energy', color: '#FCC30B', url: LINKS.sdg7, teams: 'B13' },
+  { n: 3, name: 'Good Health & Well-being', color: '#4C9F38', url: LINKS.sdg3, teams: 'B8' },
+  { n: 7, name: 'Affordable & Clean Energy', color: '#FCC30B', url: LINKS.sdg7, teams: 'B8 (solar) · B13' },
   { n: 8, name: 'Decent Work & Economic Growth', color: '#A21942', url: LINKS.sdg8, teams: 'B10' },
-  { n: 9, name: 'Industry, Innovation & Infrastructure', color: '#FD6925', url: LINKS.sdg9, teams: 'B13' },
-  { n: 11, name: 'Sustainable Cities & Communities', color: '#FD9D24', url: LINKS.sdg11, teams: 'B10 · B13 · B14' },
+  { n: 9, name: 'Industry, Innovation & Infrastructure', color: '#FD6925', url: LINKS.sdg9, teams: 'B8 · B13' },
+  { n: 11, name: 'Sustainable Cities & Communities', color: '#FD9D24', url: LINKS.sdg11, teams: 'All four teams' },
   { n: 12, name: 'Responsible Consumption & Production', color: '#BF8B2E', url: LINKS.sdg12, teams: 'B14' },
   { n: 13, name: 'Climate Action', color: '#3F7E44', url: LINKS.sdg13, teams: 'B13 · B14 (indirect)' },
 ];
@@ -148,8 +150,8 @@ export const ITEMS = [
       {
         h: 'Collaborators',
         body: [
-          'This e-Portfolio is the legacy piece for <strong>Section B</strong> of the C4 Cross-Campus Capstone Classroom. It brings together the work of four Launchpad teams (<strong>B8, B10, B13 and B14</strong>) and the Management team that supported them. The teams worked with the <strong>Toronto Parking Authority (TPA / Green P)</strong> on the Green P mobility hub at <strong>265 Willard Ave</strong>. TODO: confirm the partner and site for B8.',
-          'TODO: one sentence on <strong>B8</strong>. Team <strong>B10, Beyond Parking</strong>, looked at people: how a lot where drivers park and leave could become a "third place" where they stay, using rotating pop-ups paid for by partners. Team <strong>B13, Electrify Tomorrow</strong>, looked at EV charging: how a lot built for parked cars can become a hub for charging them. Team <strong>B14, Sortify</strong>, looked at waste: how to get the people passing through the hub to put the right item in the right bin.',
+          'This e-Portfolio is the legacy piece for <strong>Section B</strong> of the C4 Cross-Campus Capstone Classroom. It brings together the work of four Launchpad teams (<strong>B8, B10, B13 and B14</strong>) and the Management team that supported them. The teams worked with the <strong>Toronto Parking Authority (TPA / Green P)</strong>, with input from the engineering firm <strong>GHD</strong>, on the Green P mobility hub at <strong>265 Willard Ave</strong>. B8 also studied TPA\'s lot at 265 Armadale.',
+          'Team <strong>B8, Redesigning the Lot</strong>, looked at safety and accessibility: how everyone can arrive, find their way, move through the lot and leave safely and confidently. Team <strong>B10, Beyond Parking</strong>, looked at people: how a lot where drivers park and leave could become a "third place" where they stay, using rotating pop-ups paid for by partners. Team <strong>B13, Electrify Tomorrow</strong>, looked at EV charging: how a lot built for parked cars can become a hub for charging them. Team <strong>B14, Sortify</strong>, looked at waste: how to get the people passing through the hub to put the right item in the right bin.',
           'The Management team acted as a link between the two teams and the partner. We tracked progress, set up check-ins, connected the teams to partner feedback, and now synthesize the four projects into this portfolio. We are not the authors of the projects. Our job here is to show how they fit together.',
         ],
       },
@@ -179,7 +181,7 @@ export const ITEMS = [
         h: 'The central challenge',
         body: [
           '<em>How might TPA re-imagine the Green P mobility hub at 265 Willard Ave so it delivers a seamless mobility experience, with choice, ease and speed, for everyone who moves through it?</em>',
-          'Each Launchpad team answered a part of this question: B10 through what people do at the hub, B13 through energy, and B14 through waste (TODO: add B8).',
+          'Each Launchpad team answered a part of this question: B8 through safety and accessibility, B10 through what people do at the hub, B13 through energy, and B14 through waste.',
         ],
       },
       {
@@ -216,7 +218,7 @@ export const ITEMS = [
       {
         h: 'Impact on the UN SDGs',
         body: [
-          'B10, B13 and B14 together touch six Sustainable Development Goals (TODO: add the SDGs for B8). Following B14\'s own approach, we separate direct effects from indirect ones. B14 called its link to SDG 13 indirect, and we agree.',
+          'Together the four teams touch seven Sustainable Development Goals. SDG 11 (sustainable cities) is the one every team shares. Following B14\'s own approach, we separate direct effects from indirect ones. B14 called its link to SDG 13 indirect, and we agree.',
         ],
       },
     ],
@@ -239,10 +241,10 @@ export const ITEMS = [
       {
         h: 'Common threads',
         bullets: [
-          'TODO: add threads that include B8 once its final report is in. The points below are drawn from B10, B13 and B14.',
-          '<strong>Every team changed direction after TPA feedback.</strong> B10 dropped its all-in-one Green P Connect app because TPA said the idea was too broad and its own digital work was already under way. B13 dropped curbside and residential charging and moved the accessibility goal into the hub. B14 narrowed three directions down to "correct disposal first".',
-          '<strong>Each team treats the lot as a system.</strong> B10 treats it as a social and economic system (partners → pop-ups → time spent on site → revenue). B13 treats it as an energy system (solar → storage → load management → app). B14 treats it as a system of behaviour and materials (game → bin design → station placement → measurement).',
-          '<strong>Each designs for the moment of use</strong>: the hour or more an EV driver waits at a charger (B10), the 20-minute charger reservation and QR check-in (B13), and the moment someone stands at a bin holding a coffee cup (B14).',
+          '<strong>Every team changed direction after TPA feedback.</strong> B8 switched from tall streetlights to low ring lights after TPA pointed out that streetlights shine into nearby homes, which is the clearest documented case in the section of feedback changing a design. B10 dropped its all-in-one Green P Connect app because TPA said the idea was too broad and its own digital work was already under way. B13 dropped curbside and residential charging and moved the accessibility goal into the hub. B14 narrowed three directions down to "correct disposal first".',
+          '<strong>Each team treats the lot as a system.</strong> B8 treats it as a system of perception and movement (lighting → visibility → wayfinding → help nearby). B10 treats it as a social and economic system (partners → pop-ups → time spent on site → revenue). B13 treats it as an energy system (solar → storage → load management → app). B14 treats it as a system of behaviour and materials (game → bin design → station placement → measurement).',
+          '<strong>Each designs for the moment of use</strong>: walking alone to a car after dark (B8), the hour or more an EV driver waits at a charger (B10), the 20-minute charger reservation and QR check-in (B13), and the moment someone stands at a bin holding a coffee cup (B14).',
+          '<strong>Shared site observations.</strong> B8 and B10 independently noticed the same problems at Willard: no clear path to Bike Share, weak wayfinding, and a lot that feels unsafe after dark. Both also considered parcel lockers and a coffee kiosk early on and dropped them: B8 because basic safety had to come first, B10 because of cost and approvals.',
           '<strong>Each works through the Green P ecosystem, with one tension to flag.</strong> B13 extends the Green P app and B14 places stations around existing hub features. B10 was told TPA\'s digital work is already under way, which TPA should weigh against B13\'s proposed app extension.',
         ],
       },
@@ -253,15 +255,15 @@ export const ITEMS = [
       {
         h: 'Interdisciplinary connections',
         body: [
-          'B13\'s reflection names the conflict outright. Business cared about return on investment, science about grid data, environmental and urban studies about how space is used, and engineering about reliability. Outside input from GHD helped the team agree on how to judge feasibility. B14\'s mix shows in the work itself: game design and learning from education and UX, bin shapes from industrial design, and station placement from urban planning.',
+          'B13\'s reflection names the conflict outright. Business cared about return on investment, science about grid data, environmental and urban studies about how space is used, and engineering about reliability. Outside input from GHD helped the team agree on how to judge feasibility. B8\'s ethics work is the strongest in the section. It uses Crime Prevention Through Environmental Design (CPTED), separates actual safety from perceived safety, notes that more CCTV can make racialized users feel less welcome, and admits that thinking about a group is not the same as involving them. B14\'s mix shows in the work itself: game design and learning from education and UX, bin shapes from industrial design, and station placement from urban planning.',
         ],
       },
       {
         h: 'Shared challenges',
         bullets: [
-          '<strong>No baseline data.</strong> Nobody measures contamination at the site (B14), and grid capacity sets hard limits that are hard to model from outside (B13).',
+          '<strong>No baseline data.</strong> Nobody measures contamination at the site (B14), grid capacity sets hard limits that are hard to model from outside (B13), and nobody has measured how safe users feel at night (B8).',
           '<strong>Partner constraints.</strong> Good ideas outside TPA\'s mandate had to be dropped or reshaped.',
-          '<strong>Proving impact in one term.</strong> B13 and B14 rely on proposed pilots. B10 ran a real pilot, but on campus with students rather than at Willard with EV drivers, and no money changed hands.',
+          '<strong>Proving impact in one term.</strong> B8, B13 and B14 rely on proposed pilots or testing plans. B10 ran a real pilot, but on campus with students rather than at Willard with EV drivers, and no money changed hands.',
           '<strong>Converting a concept into operations.</strong> Staff workload, maintenance and capital budgets decide what actually gets built.',
         ],
       },
@@ -270,6 +272,8 @@ export const ITEMS = [
         body: [
           '<strong>The charging session is a captive moment.</strong> B13\'s app has drivers reserve a charger for about 20 minutes. B14 needs a few minutes of attention to teach sorting rules. A three-bin station at the chargers (already in B14\'s site plan), with a QR code linking to Sortify shown in the Green P app during charging, joins the two projects for almost no extra cost.',
           '<strong>One app, two behaviours.</strong> If the Green P app already handles reservations and QR check-in, it can also host the Sortify module and the QR contamination pilot. That gives TPA one channel to maintain and one data dashboard.',
+          '<strong>Two answers to the EV wait.</strong> B8 moves the chargers next to the community buildings so owners can run errands and still watch their car. B10 puts pop-ups beside the chargers so waiting drivers have something to do. They are compatible: chargers near the buildings, with a pop-up and good lighting between them.',
+          '<strong>Solar shows up twice.</strong> B8 uses it for lighting and the safety hub; B13 uses it for charging and battery storage. One solar canopy could feed both.',
           '<strong>The EV charging wait links three teams.</strong> B10 found drivers wait up to an hour on fast chargers and several hours on Level 2, with nowhere to go. A B10 pop-up on 2–4 spots next to B13\'s chargers, with one of B14\'s sorting stations beside it, turns that wait into a single "charging plaza" pilot. Drivers get somewhere to be, vendors get customers, and the bins catch the cups the pop-up creates.',
           '<strong>Measure before you scale.</strong> B14 proposed before-and-after measurement and B13 accepted a long payback. Together they point to a single pilot framework: one pilot zone at Willard, with baseline data on energy draw and contamination, reviewed together.',
         ],
@@ -278,14 +282,14 @@ export const ITEMS = [
     compare: {
       cols: ['', 'B8', 'B10', 'B13 · Electrify Tomorrow', 'B14 · Sortify'],
       rows: [
-        ['Flow being managed', 'TODO', 'People & time on site', 'Energy (electrons)', 'Materials (waste)'],
-        ['Core problem', 'TODO', 'Lot is car storage only; reliance on parking fees; idle EV wait time', 'Grid limits vs. rising EV demand', 'Bin confusion, unmeasured contamination, staff burden'],
-        ['Pivot', 'TODO', 'App + amenities → partner-funded pop-ups', 'Curbside/residential → inside the hub', 'Three directions → correct disposal first'],
-        ['Main lever', 'TODO', 'Partnerships + programming', 'Infrastructure + software', 'Education + physical design'],
-        ['Cost profile', 'TODO', 'Very low, partner-funded (~$243 pilot)', 'High capital, multi-year payback', 'Low cost, quick to pilot'],
-        ['Evidence stance', 'TODO', 'Real pilot with survey data; says plainly revenue is unproven', 'Feasibility via GHD/industry input', 'Explicit about not overclaiming; QR pilot proposed'],
-        ['Delivery channel', 'TODO', 'Physical pop-ups on site', 'Green P app extension', 'Web game + on-site stations'],
-        ['Standout strength', 'TODO', 'Tested within the term with real users', 'Interdisciplinary reflection', 'Honesty about evidence'],
+        ['Flow being managed', 'Sense of safety and access', 'People & time on site', 'Energy (electrons)', 'Materials (waste)'],
+        ['Core problem', 'Secluded, poorly lit lot; confusing layout and signs', 'Lot is car storage only; reliance on parking fees; idle EV wait time', 'Grid limits vs. rising EV demand', 'Bin confusion, unmeasured contamination, staff burden'],
+        ['Pivot', 'Tall streetlights → low ring lights + solar (TPA, Demo Day)', 'App + amenities → partner-funded pop-ups', 'Curbside/residential → inside the hub', 'Three directions → correct disposal first'],
+        ['Main lever', 'Lighting, nature, visibility, wayfinding', 'Partnerships + programming', 'Infrastructure + software', 'Education + physical design'],
+        ['Cost profile', 'Moderate, in stages (safety hub ≈ $21.8k before tax)', 'Very low, partner-funded (~$243 pilot)', 'High capital, multi-year payback', 'Low cost, quick to pilot'],
+        ['Evidence stance', '20+ sources and a CPTED ethics table; no test results yet', 'Real pilot with survey data; says plainly revenue is unproven', 'Feasibility via GHD/industry input', 'Explicit about not overclaiming; QR pilot proposed'],
+        ['Delivery channel', 'Physical redesign of the lot', 'Physical pop-ups on site', 'Green P app extension', 'Web game + on-site stations'],
+        ['Standout strength', 'Ethics and visible response to feedback', 'Tested within the term with real users', 'Interdisciplinary reflection', 'Honesty about evidence'],
       ],
     },
   },
@@ -301,7 +305,8 @@ export const ITEMS = [
       {
         h: 'Overall achievements',
         bullets: [
-          'Three complete, partner-tested concepts for the <strong>same site</strong>, which fit together rather than compete (TODO: add B8).',
+          'Four complete, partner-tested concepts for the <strong>same site</strong>, which fit together rather than compete.',
+          '<strong>B8:</strong> a staged safety and accessibility redesign: a costed safety hub, ring lights and reflective markings, AODA-based accessible parking, and relocated Bike Share and EV chargers.',
           '<strong>B10:</strong> a real pop-up pilot (Dec 2, about $243, sponsored by Celsius) with 92.7% of attendees satisfied, 9 of 16 businesses ready to join a program, and a full partner and fee model for TPA.',
           '<strong>B13:</strong> a four-part energy system (solar canopies, BESS, dynamic load management, app extension), shown in a poster, a trifold, a 3D rendering, a physical model and app mockups.',
           '<strong>B14:</strong> a working, public learning game (Sortify), three original bin designs, and a site plan with four stations across P1 and P2.',
@@ -349,10 +354,11 @@ export const ITEMS = [
     special: 'timeline',
     timeline: [
       { when: 'Kick-off', what: 'Teams receive TPA challenge; broad, ambitious first ideas (curbside charging; three waste directions).' },
-      { when: 'Research', what: 'Site research at 265 Willard: Jane Station, Bike Share, EV chargers, P1/P2 layout.' },
+      { when: 'Research', what: 'Site visits at 265 Willard (and 265 Armadale for B8): Jane Station, Bike Share, EV chargers, lighting and layout.' },
       { when: 'Oct 26', what: 'TPA meeting: bin confusion (cups, lids, mixed packaging) and litter workload surface for B14.' },
-      { when: 'Pivot', what: 'B13 moves accessibility into the hub; B14 commits to "correct disposal first".' },
+      { when: 'Pivot', what: 'B8 swaps streetlights for low ring lights; B13 moves accessibility into the hub; B14 commits to "correct disposal first".' },
       { when: 'Build', what: 'Sortify game, bin concepts, solar/BESS system design, app mockups, physical model.' },
+      { when: 'Demo Day', what: 'Feedback adds solar power to B8\'s lighting.' },
       { when: 'Dec 2', what: 'B10 runs its pop-up pilot at York\'s Atkinson lot, the only live field test in the section.' },
       { when: 'Dec 11', what: 'Final reports submitted; showcase to partner.' },
     ],
@@ -380,7 +386,7 @@ export const ITEMS = [
       {
         h: 'Successes & setbacks',
         body: [
-          'Successes: a live, public game; a rich set of physical and digital prototypes; pivots the partner supported. Setbacks: time lost on scope the partner could not adopt, and no chance to test anything in the field within the term. TODO: add any section-specific setbacks (scheduling, team changes, access to the site).',
+          'Successes: a live, public game; a real pop-up pilot; a costed safety hub design; a rich set of physical and digital prototypes; pivots the partner supported. Setbacks: time lost on scope the partner could not adopt, and only one field test (B10\'s, and off-site) within the term. TODO: add any section-specific setbacks (scheduling, team changes, access to the site).',
         ],
       },
       {
@@ -428,7 +434,7 @@ export const ITEMS = [
       {
         h: 'Knowledge transfer',
         body: [
-          'This portfolio, the two final reports, the Sortify code and the B13 renderings and model together make a handover package. TODO: link a shared folder (Drive/OneDrive) containing the reports, posters and source files for TPA and future cohorts.',
+          'This portfolio, the four final reports, the Sortify code, the B13 renderings and model, B10\'s pop-up guide and tools, and B8\'s costed safety hub design together make a handover package. TODO: link a shared folder (Drive/OneDrive) containing the reports, posters and source files for TPA and future cohorts.',
         ],
       },
       {
@@ -444,19 +450,75 @@ export const ITEMS = [
     ],
   },
 
-  // ─────────────────────── B8 (placeholder) ───────────────────────
+  // ─────────────────────── B8 · Redesigning the Lot ───────────────────────
   {
     id: 'b8-rep',
     zone: 'projects',
     team: 'B8',
     rubric: '9',
     title: 'Representation of the Project',
+    special: 'stats',
+    stats: [
+      { value: '5', label: 'site issues found at Willard and Armadale' },
+      { value: '4 × 3 m', label: 'solar-lit safety hub with an emergency call system' },
+      { value: '$21.8k', label: 'safety hub cost before tax ($21,821.25)' },
+      { value: '4 + 6', label: 'accessible spots needed at Willard and Armadale (AODA)' },
+      { value: '20+', label: 'annotated research sources' },
+    ],
+    statsNote: 'Partners: TPA and GHD. Lens: safety, security and accessibility.',
     sections: [
-      { h: 'Goals & intended outcomes', body: ['TODO: B8 goals and intended outcomes.'] },
-      { h: 'Key achievements', body: ['TODO: B8 key achievements and deliverables.'] },
-      { h: 'Strategies & processes', body: ['TODO: B8 strategies and processes.'] },
-      { h: 'Critical evaluation', body: ['TODO: B8 strengths and limitations.'] },
-      { h: 'Recommendations', body: ['TODO: B8 recommendations.'] },
+      {
+        h: 'Goals & intended outcomes',
+        body: [
+          '<em>"How might a mobility hub allow everyone to arrive, understand the space, move through it and leave safely and confidently?"</em>',
+          'Site visits to 265 Willard and 265 Armadale found five issues: sparse lighting (the few lamps tucked into corners), a confusing layout (including a Bike Share station outside the lot and blocked by a wall), misleading signage (a walkway sign with no painted crosswalk), a lot so long you can\'t see the services at the far end, and a generally uninviting look. The team turned these into two problem statements:',
+        ],
+        bullets: [
+          '<strong>Safety and security:</strong> women and people of colour feel unsafe alone at night because the lot is secluded, poorly lit and has no way to get help.',
+          '<strong>Accessibility:</strong> older adults and people with disabilities struggle because the layout is confusing and signs are unclear or missing.',
+        ],
+      },
+      {
+        h: 'Key achievements',
+        bullets: [
+          '<strong>Safety hub:</strong> a 4 × 3 m aluminum shelter near the entrance with seating, solar LED lighting and an emergency call system, costed at $21,821.25 before tax.',
+          '<strong>Lighting:</strong> ring lights around trees and reflective MMA paint on pavement markings, on timers and partly solar-powered.',
+          '<strong>Accessible parking set by AODA rules:</strong> 4 spots for Willard and 6 for Armadale, placed in pairs that share access aisles, along the edges nearest the TTC station and businesses.',
+          '<strong>Better connections:</strong> Bike Share moved to the edge closest to Jane Station, and EV chargers moved next to the community buildings so owners can watch their car from inside.',
+          '<strong>Wayfinding:</strong> painted walkways, clearer signage, braille and an emergency button.',
+          'A design that can be built <strong>in stages</strong>, so TPA can spread out the cost.',
+        ],
+      },
+      {
+        h: 'Strategies & processes',
+        body: [
+          'The core idea is that how a place makes people feel matters, not only whether it is statistically safe. So the redesign uses lighting, nature, visibility and clear wayfinding to make the lot feel welcoming, without major construction. The team grounded this in Crime Prevention Through Environmental Design (CPTED) and in 20+ annotated sources, with a focused second round of research on equity in bike sharing.',
+        ],
+      },
+      {
+        h: 'Critical evaluation',
+        body: [
+          '<strong>Strengths:</strong> the best ethics section in the section. It sets out CPTED in a table, separates actual safety from perceived safety, warns that more CCTV can make racialized users feel less welcome, and admits that thinking about these groups is not the same as involving them in the design. Partner feedback visibly changed the design, and the research is thorough.',
+          '<strong>Limitations:</strong>',
+        ],
+        bullets: [
+          'The "Project Itself" section is one paragraph about the safety hub; the lighting, layout and parking design are only explained in the Justification section.',
+          'Some facts don\'t line up across sections. The address sometimes appears as "256 Willard", and the project statement lists SDGs 3, 7, 11 and 16 while the SDG section covers 3, 7, 9 and 11.',
+          'The SDG 7 case rests on the project being "affordable", but SDG 7 is about clean energy. The solar lighting is the stronger link.',
+          '<strong>Possible compliance gap:</strong> by the team\'s own math Armadale needs 6 accessible spots, but splitting 10 spots across both lots leaves it with 5. The team treats the two lots as one, which TPA may not accept.',
+          'A user-testing plan is described, but no results are reported, and one source is a Reddit post.',
+          'The process and interdisciplinary reflections read as generic (for example, "mobility points across campus"), and the team\'s disciplines are never named.',
+        ],
+      },
+      {
+        h: 'Recommendations',
+        bullets: [
+          'Give Armadale its full 6 accessible spots, unless TPA confirms that pooling across lots meets AODA.',
+          'Build the safety hub and ring lighting first, then test with the groups named in the problem statements: women, people of colour, older adults and people with disabilities.',
+          'Measure perceived safety at night before and after, alongside lighting levels.',
+          'Make one corrected version of the report (address, SDG list) before it is handed to TPA.',
+        ],
+      },
     ],
   },
   {
@@ -466,10 +528,39 @@ export const ITEMS = [
     rubric: '10',
     title: 'Project Development Journey',
     sections: [
-      { h: 'Starting point', body: ['TODO: where B8 started.'] },
-      { h: 'Major developments', body: ['TODO: B8 pivots and milestones.'] },
-      { h: 'Challenges', body: ['TODO: B8 challenges.'] },
-      { h: 'Lessons learned', body: ['TODO: B8 lessons learned.'] },
+      {
+        h: 'Starting point',
+        body: [
+          'Site visits to 265 Willard and 265 Armadale through a safety, security and accessibility lens. Early ideas included parcel lockers and a coffee kiosk.',
+        ],
+      },
+      {
+        h: 'Major developments',
+        bullets: [
+          'The five site issues were narrowed into two problem statements (safety and security, accessibility).',
+          'Parcel lockers and the coffee kiosk were dropped, because basic safety had to come first.',
+          'TPA pointed out that tall streetlights shine into nearby homes. The team added <strong>"impact on community rhythm"</strong> as a design constraint and switched to low ring lights.',
+          'Demo Day feedback added solar power to the lighting.',
+          'AODA calculations set the accessible parking, and the safety hub was costed.',
+        ],
+      },
+      {
+        h: 'Challenges',
+        bullets: [
+          'Designing for groups the team could not directly involve in the design.',
+          'Balancing brighter lighting against neighbours\' homes.',
+          'Splitting accessible parking across two lots while meeting AODA rules.',
+          'Keeping facts consistent across a long report.',
+        ],
+      },
+      {
+        h: 'Lessons learned',
+        bullets: [
+          'Partner constraints such as "don\'t light up the neighbours" can lead to a better design.',
+          'Feeling safe and being safe are different goals, and both matter.',
+          'Thinking about users is not the same as involving them.',
+        ],
+      },
     ],
   },
   {
@@ -479,10 +570,39 @@ export const ITEMS = [
     rubric: '11',
     title: 'Project Legacy Plans',
     sections: [
-      { h: 'Future direction', body: ['TODO: B8 future direction.'] },
-      { h: 'Continuation feasibility', body: ['TODO: how feasible it is to continue B8.'] },
-      { h: 'Responsible interest holders', body: ['TODO: who owns B8 next.'] },
-      { h: 'Barriers', body: ['TODO: B8 barriers.'] },
+      {
+        h: 'Future direction',
+        body: [
+          'A staged rollout: the safety hub and ring lighting near the entrance first, then reflective markings and wayfinding, then the accessible parking layout and moving Bike Share and the EV chargers. The same approach could be used at Armadale and other Green P lots.',
+        ],
+      },
+      {
+        h: 'Continuation feasibility',
+        body: [
+          '<strong>Medium–high.</strong> Most measures need no major construction and can be phased, and the safety hub has a real cost estimate. Moving the EV chargers and Bike Share depends on electrical work and on Bike Share operations.',
+        ],
+      },
+      {
+        h: 'Responsible interest holders',
+        bullets: [
+          'TPA / Green P: owner, operator and budget holder',
+          'GHD: engineering and lighting design',
+          'Bike Share operations: moving the station',
+          'Neighbours of the lot: light spill and community rhythm',
+          'Women, people of colour, older adults and people with disabilities: to be involved in testing',
+          'Future C4 cohorts: user testing and safety measurement',
+        ],
+      },
+      {
+        h: 'Barriers',
+        bullets: [
+          'Cost (a $21.8k safety hub, plus lighting and paint)',
+          'Following AODA rules lot by lot',
+          'Electrical work to move EV chargers',
+          'Keeping emergency call systems maintained and monitored',
+          'No user-testing results yet',
+        ],
+      },
     ],
   },
 
@@ -828,7 +948,7 @@ export const ITEMS = [
       {
         h: 'Major takeaways',
         body: [
-          'Seen together, B10, B13 and B14 make the same argument from three directions (TODO: add B8). <strong>A mobility hub is much more than a parking lot</strong>. It has energy coming in, materials going out, and people who could stay instead of leaving, making small decisions at chargers, bins and pop-ups. The best designs in this section act at those moments, and they started to work once the teams fitted them to what the partner can own.',
+          'Seen together, B8, B10, B13 and B14 make the same argument from four directions. <strong>A mobility hub is much more than a parking lot</strong>. It has energy coming in, materials going out, and people who could stay instead of leaving, making small decisions at chargers, bins, pop-ups and on the walk back to the car after dark. The best designs in this section act at those moments, and they started to work once the teams fitted them to what the partner can own.',
         ],
       },
       {
@@ -882,9 +1002,9 @@ export const PANELS = [
     id: 'b8',
     zone: 'projects',
     team: 'B8',
-    title: 'B8 · TODO: Project title',
+    title: 'B8 · Redesigning the Lot',
     kicker: 'Section 3 · Individual Project Analysis',
-    object: 'B8 project pad (placeholder)',
+    object: 'Safety hub, ring-lit trees, accessible parking, wayfinding',
     items: ['b8-rep', 'b8-journey', 'b8-legacy'],
   },
   {

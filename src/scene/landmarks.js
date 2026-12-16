@@ -120,7 +120,7 @@ export function buildLandmarks(world) {
     const tex = textTexture([[String(s.n), 120, '#ffffff', '800'], ['SDG', 40, '#ffffff', '700']], { w: 256, h: 256, bg: s.color });
     const m = new THREE.MeshStandardMaterial({ map: tex });
     const side = mat(s.color);
-    const tile = mesh(new THREE.BoxGeometry(1.6, 1.6, 1.6), [side, side, m, side, m, side], { x: -5.2 + i * 2.6, y: 1.1, z: 3.2 });
+    const tile = mesh(new THREE.BoxGeometry(1.6, 1.6, 1.6), [side, side, m, side, m, side], { x: (i - (SDGS.length - 1) / 2) * 2.1, y: 1.1, z: 3.2 });
     tile.userData.bob = i;
     bb.add(tile);
   });

@@ -8,7 +8,7 @@ import { buildCars } from './scene/cars.js';
 import { buildLandmarks } from './scene/landmarks.js';
 import { buildB13 } from './scene/b13Zone.js';
 import { buildB14 } from './scene/b14Zone.js';
-import { buildPlaceholders } from './scene/placeholderZones.js';
+import { buildB8 } from './scene/b8Zone.js';
 import { buildB10 } from './scene/b10Zone.js';
 import { buildPedestrians } from './scene/pedestrians.js';
 import { createHotspots, colorFor } from './interaction/hotspots.js';
@@ -64,7 +64,7 @@ buildLandmarks(world);
 buildB13(world);
 buildB14(world);
 buildB10(world);
-buildPlaceholders(world);
+buildB8(world);
 buildPedestrians(world);
 
 // ───────────────────────── UI ─────────────────────────
